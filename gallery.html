@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>図版室 | 煙突の街から</title>
-<meta name="description" content="産業革命をテーマにしたイラストや漫画、発明品の一覧をまとめた図版室。">
+<meta name="description" content="産業革命をテーマにしたイラストや漫画、人物図鑑、発明品の一覧をまとめた図版室。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -131,10 +131,11 @@
     border-radius:2px;
     position:relative;
     overflow:hidden;
-    margin-bottom:90px;
+    margin-bottom:16px;
     transition:transform .3s ease;
   }
   .report-box:hover{transform:translateY(-3px);}
+  .report-box:last-of-type{margin-bottom:90px;}
   .report-box::before{
     content:"";position:absolute;top:0;left:0;bottom:0;width:4px;
     background:var(--enji);
@@ -263,7 +264,7 @@
   <div class="page-head-inner">
     <div class="eyebrow">IMAGES & RECORDS</div>
     <h1 class="title">図版室</h1>
-    <p>機械の図面、工場の風景、そして描いたイラストや漫画を集めた部屋。奥には発明品の一覧も置いています。</p>
+    <p>機械の図面、工場の風景、そして描いたイラストや漫画を集めた部屋。奥には人物図鑑と発明品の一覧も置いています。</p>
   </div>
 </div>
 
@@ -271,10 +272,19 @@
 
   <a class="report-box" href="report1.html">
     <div class="report-box-icon">
-      <svg viewBox="0 0 24 24" fill="none" stroke="#efe9df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M9 18h6M10 21h4"/>
-        <path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/>
-      </svg>
+      <svg viewBox="0 0 24 24" fill="none" stroke="#efe9df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+    </div>
+    <div class="report-box-text">
+      <div class="tag">WHO'S WHO</div>
+      <h3>人物図鑑</h3>
+      <p>産業革命を生きた人物たちの記録。名前・解説・生きた年数（没年齢）をまとめています。</p>
+    </div>
+    <span class="go">見る →</span>
+  </a>
+
+  <a class="report-box" href="report2.html">
+    <div class="report-box-icon">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#efe9df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"/></svg>
     </div>
     <div class="report-box-text">
       <div class="tag">INVENTIONS</div>
